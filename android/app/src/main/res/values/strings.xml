@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sugar Labyrinth</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="chapters">CHAPTERS</string>
+    <string name="rules">RULES</string>
+    <string name="stats">STATS</string>
+    <string name="settings">SETTINGS</string>
+    <string name="drop">DROP</string>
+    <string name="purge">PURGE</string>
+    <string name="resume">RESUME</string>
+    <string name="close">CLOSE</string>
+    <string name="reset">RESET</string>
+    <string name="reset_progress">RESET PROGRESS</string>
+
+    <string name="splash_title">SUGAR LABYRINTH</string>
+    <string name="splash_subtitle">CONFECTIONERY FLOW CONTROL</string>
+    <string name="splash_loading">LOADING THE LINE</string>
+
+    <string name="menu_tagline">ROUTE THE SYRUP. KEEP EVERY LINE PURE.</string>
+    <string name="menu_disclaimer">18+ FICTIONAL POINTS ONLY NO REAL MONEY</string>
+    <string name="menu_current_line">CURRENT LINE</string>
+    <string name="menu_chapters_caption">4 PRODUCTION LINES</string>
+    <string name="menu_best_fmt">BEST %1$s</string>
+    <string name="menu_no_record">NO RECORD YET</string>
+    <string name="board_of_fmt">BOARD %1$d / %2$d</string>
+    <string name="board_expert">EXPERT BOARD</string>
+    <string name="expert">EXPERT</string>
+
+    <string name="game_moves">MOVES</string>
+    <string name="game_pressure_fmt">PRESSURE %1$d / %2$d</string>
+    <string name="game_hint_valve">TOUCH A VALVE TO TURN IT 90 DEGREES</string>
+    <string name="game_hint_conveyor">CONVEYORS SWITCH THE LIVE ARM</string>
+    <string name="game_paused">LINE PAUSED</string>
+    <string name="game_plan_fmt">PLAN %1$d / %2$d UNITS</string>
+    <string name="combo_fmt">x%1$d</string>
+    <string name="quota_fmt">%1$d/%2$d</string>
+
+    <string name="result_shipped">BATCH SHIPPED</string>
+    <string name="result_out_of_moves">OUT OF MOVES</string>
+    <string name="result_boiler">BOILER BLEW</string>
+    <string name="result_shipped_sub">THE PLAN IS COMPLETE AND EVERY LINE RAN PURE.</string>
+    <string name="result_out_of_moves_sub">THE SHIFT ENDED WITH THE PLAN UNFINISHED.</string>
+    <string name="result_boiler_sub">THE GAUGE PEAKED AND THE LINE SHUT ITSELF DOWN.</string>
+    <string name="result_points">POINTS</string>
+    <string name="result_units">UNITS SHIPPED</string>
+    <string name="result_clean_pours">CLEAN POURS</string>
+    <string name="result_contaminated">CONTAMINATED</string>
+    <string name="result_pressure_left">PRESSURE LEFT</string>
+    <string name="result_moves_left">MOVES LEFT</string>
+    <string name="result_recipe">BONUS RECIPE</string>
+    <string name="result_recipe_missed">NOT THIS SHIFT</string>
+    <string name="ratio_fmt">%1$d / %2$d</string>
+
+    <string name="stat_score">SCORE</string>
+    <string name="stat_stars">STARS</string>
+    <string name="stat_best">BEST</string>
+
+    <string name="recipe_pure_batch">PURE BATCH</string>
+    <string name="recipe_copper_saver">COPPER SAVER</string>
+    <string name="recipe_pistachio_first">PISTACHIO FIRST</string>
+    <string name="recipe_low_pressure">LOW PRESSURE</string>
+    <string name="recipe_pure_batch_desc">FINISH WITH NO CONTAMINATION AT ALL</string>
+    <string name="recipe_copper_saver_desc">FINISH WITH FOUR OR MORE MOVES LEFT</string>
+    <string name="recipe_pistachio_first_desc">FILL THE PISTACHIO TANK BEFORE ANY OTHER</string>
+    <string name="recipe_low_pressure_desc">FINISH WITH PRESSURE THREE OR BELOW</string>
+
+    <string name="chapters_title">PRODUCTION LINES</string>
+    <string name="chapter_1_name">SYRUP ROOM</string>
+    <string name="chapter_2_name">CARAMEL LINE</string>
+    <string name="chapter_3_name">GLASS HALL</string>
+    <string name="chapter_4_name">COPPER VAULT</string>
+    <string name="chapter_1_sub">TWO DRUMS, TWO TANKS, ONE CLEAN POUR</string>
+    <string name="chapter_2_sub">CONVEYORS JOIN THE SHIFT</string>
+    <string name="chapter_3_sub">THREE FLAVOURS SHARE THE FLOOR</string>
+    <string name="chapter_4_sub">FULL QUOTAS UNDER A TIGHT GAUGE</string>
+    <string name="chapter_locked_fmt">UNLOCKS AT %1$d STARS</string>
+    <string name="chapter_line_fmt">LINE %1$d</string>
+    <string name="chapter_expert_locked">CLEAR ALL SIX BOARDS TO OPEN THE EXPERT SHIFT</string>
+
+    <string name="rules_title">PRODUCTION RULES</string>
+    <string name="rules_legend">FLAVOURS ON THE FLOOR</string>
+    <string name="rules_plan_title">THE PLAN</string>
+    <string name="rules_plan_body">EVERY TANK ASKS FOR ONE FLAVOUR AND A NUMBER OF UNITS. FILL THEM ALL TO SHIP THE BATCH.</string>
+    <string name="rules_valve_title">VALVES</string>
+    <string name="rules_valve_body">TOUCH A PIPE TO TURN IT 90 DEGREES CLOCKWISE. EACH TURN COSTS ONE MOVE.</string>
+    <string name="rules_contamination_title">CONTAMINATION</string>
+    <string name="rules_contamination_body">WHERE TWO FLAVOURS MEET THE LINE IS SPOILED. THE RING MARKS IT AND THE GAUGE CLIMBS.</string>
+    <string name="rules_conveyor_title">CONVEYOR SWITCH</string>
+    <string name="rules_conveyor_body">A CONVEYOR FEEDS ONE ARM AT A TIME. TOUCH IT TO MOVE THE SYRUP TO THE OTHER ARM.</string>
+    <string name="rules_pressure_title">PRESSURE</string>
+    <string name="rules_pressure_body">EVERY POUR ADDS ONE. A SPOILED TANK ADDS TWO. A POUR THAT DELIVERS NOTHING ADDS THREE MORE.</string>
+    <string name="rules_purge_title">PURGE</string>
+    <string name="rules_purge_body">PURGE COSTS TWO MOVES, CLEARS EVERY SPOILED LINE AND DROPS THE GAUGE BY THREE.</string>
+    <string name="rules_recipe_title">BONUS RECIPES</string>
+    <string name="rules_recipe_body">EACH BOARD CARRIES ONE RECIPE. MEET IT FOR 400 POINTS AND THE THIRD STAR.</string>
+    <string name="rules_stars_title">STARS</string>
+    <string name="rules_stars_body">ONE STAR FOR THE CLEAR, TWO WITH MOVES TO SPARE, THREE WITH THE RECIPE DONE.</string>
+
+    <string name="flavour_raspberry">RASPBERRY</string>
+    <string name="flavour_pistachio">PISTACHIO</string>
+    <string name="flavour_vanilla">VANILLA CREAM</string>
+
+    <string name="stats_title">SHIFT RECORD</string>
+    <string name="stats_best_score">BEST SCORE</string>
+    <string name="stats_boards">BOARDS CLEARED</string>
+    <string name="stats_stars">STARS EARNED</string>
+    <string name="stats_clean">CLEAN POURS</string>
+    <string name="stats_contaminations">CONTAMINATIONS</string>
+    <string name="stats_purges">PURGES USED</string>
+    <string name="stats_expert">EXPERT BOARDS</string>
+    <string name="stats_combo">BEST COMBO</string>
+    <string name="stats_blind">BLIND SHIFTS</string>
+    <string name="stats_empty">NO SHIFTS LOGGED YET - SHIP YOUR FIRST BATCH.</string>
+
+    <string name="settings_title">LINE OPTIONS</string>
+    <string name="setting_patterns">COLOURBLIND PATTERNS</string>
+    <string name="setting_patterns_desc">MARK EACH FLAVOUR WITH ITS OWN TEXTURE IN THE CHANNEL</string>
+    <string name="setting_preview">DRY-RUN PREVIEW</string>
+    <string name="setting_preview_desc">TINT WHATEVER IS CONNECTED BEFORE YOU COMMIT THE POUR</string>
+    <string name="setting_expert">EXPERT BUDGET</string>
+    <string name="setting_expert_desc">RUN EVERY NORMAL BOARD ON THE TIGHT EXPERT MOVE SLACK</string>
+    <string name="setting_on">ON</string>
+    <string name="setting_off">OFF</string>
+    <string name="reset_dialog_body">THIS CLEARS EVERY STAR, SCORE AND COUNTER FROM THIS DEVICE.</string>
+
+    <string name="cd_logo">FACTORY VALVE EMBLEM</string>
+    <string name="cd_pause">PAUSE THE LINE</string>
+    <string name="cd_gauge">PRESSURE GAUGE</string>
+    <string name="cd_tank">GLASS TANK</string>
+    <string name="cd_source">SYRUP DRUM</string>
+    <string name="cd_star_earned">STAR EARNED</string>
+    <string name="cd_star_empty">STAR NOT EARNED</string>
+    <string name="cd_locked">LOCKED</string>
+    <string name="state_disabled">DISABLED</string>
+    <string name="state_locked">LOCKED</string>
+    <string name="state_cleared">CLEARED</string>
+</resources>
